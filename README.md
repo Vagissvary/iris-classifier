@@ -17,7 +17,7 @@ This model predicts the species of an Iris flower (setosa, versicolor or virgini
 
 Confusion matrix of the chosen model:
 
-![Confusion matrix](confusion_matrix.png)
+![k-NN Confusion matrix](confusion_matrix.png)
 
 ## Conclusion
 I chose the k-NN model because it gave the highest test accuracy of 100%. It performed much better than the baseline, which always predicts the same species. Setosa is easy to identify because its petals are much smaller. Versicolor and virginica are harder to separate because their measurements overlap.
